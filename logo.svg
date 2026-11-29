@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 130" role="img" aria-label="AgriChem Africa Ltd logo">
+  <g transform="rotate(-18 100 65)">
+    <ellipse cx="100" cy="65" rx="95" ry="53" fill="#e8dc1e"/>
+    <ellipse cx="100" cy="65" rx="83" ry="42" fill="#2aa63c"/>
+    <text x="106" y="52" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="16.5" fill="#fff">AGRICHEM</text>
+    <path d="M40 68 L170 56" stroke="#e03a2a" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="112" y="85" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#fff">AFRICA LTD</text>
+    <text x="44" y="96" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" fill="#e03a2a" stroke="#e8dc1e" stroke-width="1.5">A</text>
+  </g>
+</svg>
